@@ -1,6 +1,6 @@
 # Privacy Policy — Billing & Quotation App
 
-**Last updated: July 2, 2025**
+**Last updated: July 16, 2026**
 
 ## 1. Information We Collect
 
